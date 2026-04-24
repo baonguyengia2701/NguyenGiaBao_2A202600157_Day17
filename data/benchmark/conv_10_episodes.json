@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "summary": "User introduced themselves as Lan, a full-stack developer who likes TypeScript.",
+    "outcome": "Established user's identity and interests related to programming.",
+    "context": {
+      "user_input": "Tôi tên Lan, là full-stack developer, thích dùng TypeScript"
+    },
+    "tags": [],
+    "timestamp": "2026-04-24T12:19:39.485892"
+  },
+  {
+    "id": 2,
+    "summary": "User completed a migration from JavaScript to TypeScript for a project.",
+    "outcome": "User successfully transitioned the project to TypeScript.",
+    "context": {
+      "user_input": "Tuần trước tôi đã hoàn thành migration từ JavaScript sang TypeScript cho dự án"
+    },
+    "tags": [],
+    "timestamp": "2026-04-24T12:19:43.021317"
+  },
+  {
+    "id": 3,
+    "summary": "User successfully completed a migration and achieved a 30% reduction in bugs.",
+    "outcome": "The conversation highlighted the benefits of the migration.",
+    "context": {
+      "user_input": "Migration thành công, giảm được 30% bugs"
+    },
+    "tags": [],
+    "timestamp": "2026-04-24T12:19:46.817833"
+  },
+  {
+    "id": 4,
+    "summary": "The user expressed a desire to set up database indexing for a project.",
+    "outcome": "The assistant provided steps and considerations for setting up database indexing.",
+    "context": {
+      "user_input": "Bây giờ tôi muốn setup database indexing cho project"
+    },
+    "tags": [],
+    "timestamp": "2026-04-24T12:19:52.633119"
+  },
+  {
+    "id": 5,
+    "summary": "User asked for indexing strategy suggestions.",
+    "outcome": "Assistant provided several indexing strategies.",
+    "context": {
+      "user_input": "Gợi ý indexing strategy dựa trên kiến thức bạn có"
+    },
+    "tags": [],
+    "timestamp": "2026-04-24T12:20:01.013318"
+  },
+  {
+    "id": 6,
+    "summary": "User shared personal information about their profession and recent project experience, and stated their current need regarding database indexing.",
+    "outcome": "User's needs and professional background were identified.",
+    "context": {
+      "user_input": "Tóm tắt: tôi là ai, đã làm gì trước đó, và đang cần gì?"
+    },
+    "tags": [],
+    "timestamp": "2026-04-24T12:20:05.825743"
+  },
+  {
+    "id": 7,
+    "summary": "The user, named Lan, received advice on various focus areas to enhance skills and career development in software engineering.",
+    "outcome": "Lan was provided with targeted suggestions for improving performance, architecture knowledge, DevOps, testing, community involvement, and personal projects.",
+    "context": {
+      "user_input": "Dựa trên profile và kinh nghiệm của tôi, tôi nên focus vào gì tiếp?"
+    },
+    "tags": [],
+    "timestamp": "2026-04-24T12:20:13.942934"
+  }
+]

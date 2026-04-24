@@ -1,0 +1,1 @@
+Git branching strategy: Sử dụng main/master cho production, develop cho development. Feature branches tạo từ develop, merge back qua pull request. Hotfix branches tạo từ main.

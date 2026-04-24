@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "summary": "User shared their allergy to cow's milk.",
+    "outcome": "User is open to learning about alternatives and precautions regarding their allergy.",
+    "context": {
+      "user_input": "Tôi dị ứng sữa bò"
+    },
+    "tags": [],
+    "timestamp": "2026-04-24T12:01:33.021281"
+  },
+  {
+    "id": 2,
+    "summary": "The user requested meal suggestions suitable for their dietary needs.",
+    "outcome": "The assistant provided a meal plan that avoids cow's milk.",
+    "context": {
+      "user_input": "Gợi ý cho tôi thực đơn phù hợp"
+    },
+    "tags": [],
+    "timestamp": "2026-04-24T12:01:39.652412"
+  },
+  {
+    "id": 3,
+    "summary": "The user clarified their allergy to soy instead of cow's milk, leading to an adjustment in their meal plan.",
+    "outcome": "A suitable meal plan was created to avoid soy products.",
+    "context": {
+      "user_input": "À nhầm, tôi dị ứng đậu nành chứ không phải sữa bò"
+    },
+    "tags": [],
+    "timestamp": "2026-04-24T12:01:48.472276"
+  },
+  {
+    "id": 4,
+    "summary": "The user confirmed their allergies to soy and cow's milk.",
+    "outcome": "User's allergies were noted for further assistance.",
+    "context": {
+      "user_input": "Vậy tôi dị ứng gì?"
+    },
+    "tags": [],
+    "timestamp": "2026-04-24T12:01:54.028832"
+  },
+  {
+    "id": 5,
+    "summary": "The user requested a new meal plan suitable for their allergies.",
+    "outcome": "A customized meal plan was provided based on the user's allergies.",
+    "context": {
+      "user_input": "Gợi ý thực đơn mới phù hợp với dị ứng của tôi"
+    },
+    "tags": [],
+    "timestamp": "2026-04-24T12:02:02.433713"
+  },
+  {
+    "id": 6,
+    "summary": "User mentioned an allergy to cow's milk.",
+    "outcome": "User's allergy information was noted for further assistance.",
+    "context": {
+      "user_input": "Tôi dị ứng sữa bò"
+    },
+    "tags": [],
+    "timestamp": "2026-04-24T12:07:43.259501"
+  },
+  {
+    "id": 7,
+    "summary": "The user requested a suitable meal plan based on their allergies.",
+    "outcome": "A customized meal plan was provided, taking into account the user's allergies.",
+    "context": {
+      "user_input": "Gợi ý cho tôi thực đơn phù hợp"
+    },
+    "tags": [],
+    "timestamp": "2026-04-24T12:07:49.304657"
+  },
+  {
+    "id": 8,
+    "summary": "User clarified their allergy to soy instead of cow's milk.",
+    "outcome": "User's allergy information was updated.",
+    "context": {
+      "user_input": "À nhầm, tôi dị ứng đậu nành chứ không phải sữa bò"
+    },
+    "tags": [],
+    "timestamp": "2026-04-24T12:07:52.547434"
+  },
+  {
+    "id": 9,
+    "summary": "User inquired about their allergies.",
+    "outcome": "Identified allergies to soy and cow's milk.",
+    "context": {
+      "user_input": "Vậy tôi dị ứng gì?"
+    },
+    "tags": [],
+    "timestamp": "2026-04-24T12:07:56.338850"
+  },
+  {
+    "id": 10,
+    "summary": "The user requested a new meal plan suitable for their allergies.",
+    "outcome": "The assistant provided a customized meal plan avoiding soy and cow's milk.",
+    "context": {
+      "user_input": "Gợi ý thực đơn mới phù hợp với dị ứng của tôi"
+    },
+    "tags": [],
+    "timestamp": "2026-04-24T12:08:03.335620"
+  }
+]

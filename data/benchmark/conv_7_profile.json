@@ -1,0 +1,52 @@
+{
+  "age": {
+    "value": "26",
+    "updated_at": "2026-04-24T12:17:04.772836",
+    "previous_value": "26"
+  },
+  "location": {
+    "value": "TP.HCM",
+    "updated_at": "2026-04-24T12:17:04.773390",
+    "previous_value": "TP.HCM"
+  },
+  "favorite_drink": {
+    "value": "cà phê sữa đá",
+    "updated_at": "2026-04-24T12:16:36.199553",
+    "previous_value": null
+  },
+  "birthday": {
+    "value": "last week",
+    "updated_at": "2026-04-24T12:16:57.772896",
+    "previous_value": "last week"
+  },
+  "previous_location": {
+    "value": "Hà Nội",
+    "updated_at": "2026-04-24T12:17:04.773801",
+    "previous_value": "Hà Nội"
+  },
+  "beverage_preference": {
+    "value": "trà đào",
+    "updated_at": "2026-04-24T12:16:51.704646",
+    "previous_value": null
+  },
+  "previous_drink_preference": {
+    "value": "cà phê sữa đá",
+    "updated_at": "2026-04-24T12:16:57.773958",
+    "previous_value": null
+  },
+  "recent_drink_preference": {
+    "value": "trà đào",
+    "updated_at": "2026-04-24T12:16:57.774818",
+    "previous_value": null
+  },
+  "favorite_drink_current": {
+    "value": "trà đào",
+    "updated_at": "2026-04-24T12:17:04.774169",
+    "previous_value": null
+  },
+  "favorite_drink_previous": {
+    "value": "cà phê sữa đá",
+    "updated_at": "2026-04-24T12:17:04.774484",
+    "previous_value": null
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "debugged_technology": {
+    "value": "Docker networking",
+    "updated_at": "2026-04-24T12:02:35.340323",
+    "previous_value": null
+  },
+  "issue_encountered": {
+    "value": "containers could not communicate with each other via localhost",
+    "updated_at": "2026-04-24T12:09:09.745850",
+    "previous_value": "containers could not communicate via localhost"
+  },
+  "previous_experience": {
+    "value": "learned how to solve the issue of containers not communicating through localhost",
+    "updated_at": "2026-04-24T12:02:47.550103",
+    "previous_value": null
+  },
+  "knowledge": {
+    "value": "using service names in docker-compose.yml instead of localhost",
+    "updated_at": "2026-04-24T12:02:47.550799",
+    "previous_value": null
+  },
+  "understanding": {
+    "value": "containers need to be in the same Docker network to connect",
+    "updated_at": "2026-04-24T12:02:47.551131",
+    "previous_value": null
+  },
+  "topic_of_study": {
+    "value": "Docker networking",
+    "updated_at": "2026-04-24T12:02:58.512075",
+    "previous_value": null
+  },
+  "solution_learned": {
+    "value": "use service names in docker-compose.yml instead of localhost",
+    "updated_at": "2026-04-24T12:09:09.746251",
+    "previous_value": "use service names in docker-compose.yml instead of localhost"
+  },
+  "requirement_for_connection": {
+    "value": "containers need to be on the same Docker network",
+    "updated_at": "2026-04-24T12:02:58.513183",
+    "previous_value": null
+  },
+  "experience_applied": {
+    "value": "successfully applied the solution to resolve the issue",
+    "updated_at": "2026-04-24T12:09:09.746913",
+    "previous_value": "successfully applied previous knowledge to solve the issue"
+  },
+  "fact_category": {
+    "value": "user has learned to resolve Docker networking issues using service names in docker-compose.yml",
+    "updated_at": "2026-04-24T12:08:31.695492",
+    "previous_value": "user encountered issues with container communication using localhost"
+  },
+  "fix_issue_method": {
+    "value": "using service name in docker-compose.yml instead of localhost",
+    "updated_at": "2026-04-24T12:08:48.702627",
+    "previous_value": null
+  },
+  "docker_container_network": {
+    "value": "containers need to be on the same Docker network to communicate",
+    "updated_at": "2026-04-24T12:08:48.703716",
+    "previous_value": null
+  },
+  "learning_topic": {
+    "value": "Docker networking",
+    "updated_at": "2026-04-24T12:09:09.745107",
+    "previous_value": null
+  },
+  "network_requirement": {
+    "value": "containers need to be in the same Docker network to connect",
+    "updated_at": "2026-04-24T12:09:09.746582",
+    "previous_value": null
+  }
+}

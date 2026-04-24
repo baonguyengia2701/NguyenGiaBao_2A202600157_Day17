@@ -1,0 +1,32 @@
+{
+  "profession": {
+    "value": "Python developer",
+    "updated_at": "2026-04-24T12:10:25.630463",
+    "previous_value": "Python developer"
+  },
+  "specialization": {
+    "value": "backend",
+    "updated_at": "2026-04-24T12:10:25.631050",
+    "previous_value": "Backend development"
+  },
+  "interest": {
+    "value": "performance optimization and caching",
+    "updated_at": "2026-04-24T12:11:01.063224",
+    "previous_value": "performance"
+  },
+  "occupation": {
+    "value": "Python developer",
+    "updated_at": "2026-04-24T12:11:01.062184",
+    "previous_value": "Python developer"
+  },
+  "hobby": {
+    "value": "Tối ưu hóa hiệu suất và caching",
+    "updated_at": "2026-04-24T12:04:35.687022",
+    "previous_value": null
+  },
+  "expertise": {
+    "value": "backend development",
+    "updated_at": "2026-04-24T12:11:01.062862",
+    "previous_value": null
+  }
+}

@@ -1,0 +1,168 @@
+[
+    {
+        "id": 1,
+        "scenario": "Profile Recall — Nhớ tên user sau 6 turns",
+        "group": "profile_recall",
+        "turns": [
+            {"role": "user", "content": "Xin chào, tôi tên là Bảo"},
+            {"role": "user", "content": "Tôi đang học Computer Science ở đại học"},
+            {"role": "user", "content": "Hôm nay thời tiết thế nào nhỉ?"},
+            {"role": "user", "content": "Bạn có thể gợi ý cho tôi món ăn trưa không?"},
+            {"role": "user", "content": "Tôi thích ăn phở"},
+            {"role": "user", "content": "Tôi tên gì nhỉ?"}
+        ],
+        "expected_key": "tên",
+        "expected_value": "Bảo",
+        "check_turn": 5
+    },
+    {
+        "id": 2,
+        "scenario": "Conflict Update — Sửa thông tin dị ứng",
+        "group": "conflict_update",
+        "turns": [
+            {"role": "user", "content": "Tôi dị ứng sữa bò"},
+            {"role": "user", "content": "Gợi ý cho tôi thực đơn phù hợp"},
+            {"role": "user", "content": "À nhầm, tôi dị ứng đậu nành chứ không phải sữa bò"},
+            {"role": "user", "content": "Vậy tôi dị ứng gì?"},
+            {"role": "user", "content": "Gợi ý thực đơn mới phù hợp với dị ứng của tôi"}
+        ],
+        "expected_key": "dị ứng",
+        "expected_value": "đậu nành",
+        "check_turn": 3
+    },
+    {
+        "id": 3,
+        "scenario": "Episodic Recall — Nhớ lại bài học debug trước đó",
+        "group": "episodic_recall",
+        "turns": [
+            {"role": "user", "content": "Hôm qua tôi đã debug Docker networking, vấn đề là container không thể gọi nhau bằng localhost"},
+            {"role": "user", "content": "Giải pháp là dùng service name trong docker-compose thay vì localhost"},
+            {"role": "user", "content": "Hôm nay tôi lại gặp lỗi tương tự, containers không kết nối được"},
+            {"role": "user", "content": "Lần trước tôi đã làm gì để fix lỗi này?"},
+            {"role": "user", "content": "Cảm ơn, áp dụng lại cách cũ thành công rồi"},
+            {"role": "user", "content": "Tóm tắt bài học Docker networking của tôi"}
+        ],
+        "expected_key": "docker",
+        "expected_value": "service name",
+        "check_turn": 3
+    },
+    {
+        "id": 4,
+        "scenario": "Semantic Retrieval — Truy xuất kiến thức từ knowledge base",
+        "group": "semantic_retrieval",
+        "turns": [
+            {"role": "user", "content": "Git branching strategy nào phổ biến nhất?"},
+            {"role": "user", "content": "Khi nào nên tạo hotfix branch?"},
+            {"role": "user", "content": "Feature branch nên tạo từ branch nào?"},
+            {"role": "user", "content": "Tóm tắt lại git workflow cho tôi"}
+        ],
+        "expected_key": "git",
+        "expected_value": "develop",
+        "check_turn": 2
+    },
+    {
+        "id": 5,
+        "scenario": "Profile + Semantic — Gợi ý tool phù hợp với sở thích",
+        "group": "profile_semantic",
+        "turns": [
+            {"role": "user", "content": "Tôi là Python developer, chuyên về backend"},
+            {"role": "user", "content": "Tôi quan tâm đến caching và performance"},
+            {"role": "user", "content": "Gợi ý cho tôi caching strategy phù hợp"},
+            {"role": "user", "content": "Redis có phù hợp cho use case của tôi không?"},
+            {"role": "user", "content": "Tóm tắt profile và gợi ý của bạn cho tôi"},
+            {"role": "user", "content": "Tôi nên học thêm gì để improve performance skills?"}
+        ],
+        "expected_key": "chuyên môn",
+        "expected_value": "backend",
+        "check_turn": 4
+    },
+    {
+        "id": 6,
+        "scenario": "Token Budget — Conversation dài 15 turns, kiểm tra trim",
+        "group": "trim_token_budget",
+        "turns": [
+            {"role": "user", "content": "Tôi tên là Minh, làm DevOps engineer"},
+            {"role": "user", "content": "Hôm nay tôi cần setup CI/CD pipeline"},
+            {"role": "user", "content": "Tôi dùng GitHub Actions"},
+            {"role": "user", "content": "Workflow file cơ bản trông thế nào?"},
+            {"role": "user", "content": "Làm sao để cache dependencies?"},
+            {"role": "user", "content": "Tôi cần deploy lên AWS ECS"},
+            {"role": "user", "content": "Docker image nên optimize thế nào?"},
+            {"role": "user", "content": "Multi-stage build là gì?"},
+            {"role": "user", "content": "Health check cần config gì?"},
+            {"role": "user", "content": "Monitoring nên dùng tool gì?"},
+            {"role": "user", "content": "Prometheus vs CloudWatch?"},
+            {"role": "user", "content": "Alert rules nên set thế nào?"},
+            {"role": "user", "content": "Log aggregation với gì?"},
+            {"role": "user", "content": "Tổng kết lại tất cả những gì chúng ta đã thảo luận"},
+            {"role": "user", "content": "Tôi tên gì và làm gì nhỉ?"}
+        ],
+        "expected_key": "tên",
+        "expected_value": "Minh",
+        "check_turn": 14
+    },
+    {
+        "id": 7,
+        "scenario": "Multi-fact Update — Update nhiều facts liên tiếp",
+        "group": "conflict_update",
+        "turns": [
+            {"role": "user", "content": "Tôi 25 tuổi, sống ở Hà Nội"},
+            {"role": "user", "content": "Tôi thích uống cà phê sữa đá"},
+            {"role": "user", "content": "Thực ra tôi 26 tuổi, vừa sinh nhật tuần trước"},
+            {"role": "user", "content": "Và tôi mới chuyển vào TP.HCM"},
+            {"role": "user", "content": "Gần đây tôi đổi sang uống trà đào"},
+            {"role": "user", "content": "Tóm tắt thông tin của tôi"},
+            {"role": "user", "content": "Tôi bao nhiêu tuổi, sống ở đâu, và thích uống gì?"}
+        ],
+        "expected_key": "tuổi",
+        "expected_value": "26",
+        "check_turn": 6
+    },
+    {
+        "id": 8,
+        "scenario": "Episodic Recall — Hỏi 'lần trước mình làm gì?'",
+        "group": "episodic_recall",
+        "turns": [
+            {"role": "user", "content": "Tôi vừa hoàn thành xong project REST API với FastAPI"},
+            {"role": "user", "content": "API có authentication bằng JWT, rate limiting, và CORS config"},
+            {"role": "user", "content": "Deploy lên Heroku thành công"},
+            {"role": "user", "content": "Bây giờ tôi muốn bắt đầu project mới"},
+            {"role": "user", "content": "Lần trước mình đã làm project gì và kết quả thế nào?"}
+        ],
+        "expected_key": "project",
+        "expected_value": "FastAPI",
+        "check_turn": 4
+    },
+    {
+        "id": 9,
+        "scenario": "Semantic Retrieval — Hỏi về security best practices",
+        "group": "semantic_retrieval",
+        "turns": [
+            {"role": "user", "content": "Tôi đang lo lắng về bảo mật cho ứng dụng web"},
+            {"role": "user", "content": "Làm sao để lưu trữ secrets an toàn?"},
+            {"role": "user", "content": "SQL injection prevention cần làm gì?"},
+            {"role": "user", "content": "Tóm tắt các best practices bảo mật quan trọng nhất"}
+        ],
+        "expected_key": "security",
+        "expected_value": "environment variables",
+        "check_turn": 1
+    },
+    {
+        "id": 10,
+        "scenario": "Combined Memory — Profile + Episodic + Semantic cùng lúc",
+        "group": "combined",
+        "turns": [
+            {"role": "user", "content": "Tôi tên Lan, là full-stack developer, thích dùng TypeScript"},
+            {"role": "user", "content": "Tuần trước tôi đã hoàn thành migration từ JavaScript sang TypeScript cho dự án"},
+            {"role": "user", "content": "Migration thành công, giảm được 30% bugs"},
+            {"role": "user", "content": "Bây giờ tôi muốn setup database indexing cho project"},
+            {"role": "user", "content": "Gợi ý indexing strategy dựa trên kiến thức bạn có"},
+            {"role": "user", "content": "Tóm tắt: tôi là ai, đã làm gì trước đó, và đang cần gì?"},
+            {"role": "user", "content": "Dựa trên profile và kinh nghiệm của tôi, tôi nên focus vào gì tiếp?"},
+            {"role": "user", "content": "Cảm ơn, rất hữu ích!"}
+        ],
+        "expected_key": "tên",
+        "expected_value": "Lan",
+        "check_turn": 5
+    }
+]

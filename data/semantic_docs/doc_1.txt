@@ -1,0 +1,1 @@
+Docker networking: Khi containers cần giao tiếp với nhau, sử dụng docker network hoặc docker-compose. Containers trong cùng network có thể gọi nhau bằng service name thay vì localhost.

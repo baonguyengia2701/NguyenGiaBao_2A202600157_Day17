@@ -1,0 +1,12 @@
+{
+  "allergy": {
+    "value": "soy and cow's milk",
+    "updated_at": "2026-04-24T12:08:03.335120",
+    "previous_value": "sữa bò"
+  },
+  "dietary_restriction": {
+    "value": "avoids cow's milk due to allergy",
+    "updated_at": "2026-04-24T12:01:39.651973",
+    "previous_value": null
+  }
+}

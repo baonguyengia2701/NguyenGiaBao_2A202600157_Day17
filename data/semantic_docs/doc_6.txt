@@ -1,0 +1,1 @@
+Caching strategies: Cache-aside pattern phổ biến nhất. Redis là in-memory cache phổ biến. TTL (Time-to-Live) để tự động expire cache. Cache invalidation là bài toán khó nhất trong computer science.

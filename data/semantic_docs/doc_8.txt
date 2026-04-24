@@ -1,0 +1,1 @@
+Security best practices: Không hardcode secrets, dùng environment variables hoặc vault. HTTPS everywhere. Input validation. SQL injection prevention. CORS configuration. Rate limiting.

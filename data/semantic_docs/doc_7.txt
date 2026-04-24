@@ -1,0 +1,1 @@
+Monitoring và logging: Sử dụng structured logging (JSON format). Centralized logging với ELK stack hoặc Grafana Loki. Metrics với Prometheus + Grafana. Alert rules cho critical thresholds.

@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "summary": "User shared their age and location.",
+    "outcome": "User provided personal information.",
+    "context": {
+      "user_input": "Tôi 25 tuổi, sống ở Hà Nội"
+    },
+    "tags": [],
+    "timestamp": "2026-04-24T12:16:32.999308"
+  },
+  {
+    "id": 2,
+    "summary": "User shared their age and that they recently celebrated their birthday.",
+    "outcome": "User's age and birthday details were acknowledged.",
+    "context": {
+      "user_input": "Thực ra tôi 26 tuổi, vừa sinh nhật tuần trước"
+    },
+    "tags": [],
+    "timestamp": "2026-04-24T12:16:44.376188"
+  },
+  {
+    "id": 3,
+    "summary": "User shared that they recently moved to TP.HCM from Hà Nội.",
+    "outcome": "User is experiencing life in TP.HCM.",
+    "context": {
+      "user_input": "Và tôi mới chuyển vào TP.HCM"
+    },
+    "tags": [],
+    "timestamp": "2026-04-24T12:16:48.246738"
+  },
+  {
+    "id": 4,
+    "summary": "The user provided personal information including age, birthday, location, previous location, and drink preferences.",
+    "outcome": "User's personal facts were successfully summarized.",
+    "context": {
+      "user_input": "Tóm tắt thông tin của tôi"
+    },
+    "tags": [],
+    "timestamp": "2026-04-24T12:16:57.775201"
+  },
+  {
+    "id": 5,
+    "summary": "User inquired about their age, location, and favorite drink.",
+    "outcome": "Assistant provided information about the user's age, current and previous locations, and favorite drinks.",
+    "context": {
+      "user_input": "Tôi bao nhiêu tuổi, sống ở đâu, và thích uống gì?"
+    },
+    "tags": [],
+    "timestamp": "2026-04-24T12:17:04.774779"
+  }
+]

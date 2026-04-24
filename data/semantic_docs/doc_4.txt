@@ -1,0 +1,1 @@
+REST API best practices: Sử dụng HTTP methods đúng (GET, POST, PUT, DELETE). Response codes: 200 OK, 201 Created, 400 Bad Request, 404 Not Found, 500 Internal Server Error. Luôn version API (/api/v1/).

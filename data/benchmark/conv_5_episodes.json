@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "summary": "User introduced themselves as a Python developer specializing in backend development.",
+    "outcome": "User may seek support or guidance on backend-related topics.",
+    "context": {
+      "user_input": "Tôi là Python developer, chuyên về backend"
+    },
+    "tags": [],
+    "timestamp": "2026-04-24T12:04:02.750197"
+  },
+  {
+    "id": 2,
+    "summary": "User expressed interest in caching and performance, leading to a discussion about strategies and tools related to those topics.",
+    "outcome": "User received information on caching strategies and performance optimization.",
+    "context": {
+      "user_input": "Tôi quan tâm đến caching và performance"
+    },
+    "tags": [],
+    "timestamp": "2026-04-24T12:04:09.415654"
+  },
+  {
+    "id": 3,
+    "summary": "The user inquired about the suitability of Redis for their use case, and the assistant provided detailed information regarding Redis features relevant to the user's potential application.",
+    "outcome": "The user received insights into Redis and its benefits for their application development.",
+    "context": {
+      "user_input": "Redis có phù hợp cho use case của tôi không?"
+    },
+    "tags": [],
+    "timestamp": "2026-04-24T12:04:27.636969"
+  },
+  {
+    "id": 4,
+    "summary": "User requested a summary of their profile and suggestions related to caching and performance.",
+    "outcome": "Profile summary and suggestions were provided.",
+    "context": {
+      "user_input": "Tóm tắt profile và gợi ý của bạn cho tôi"
+    },
+    "tags": [],
+    "timestamp": "2026-04-24T12:04:35.687428"
+  },
+  {
+    "id": 5,
+    "summary": "User identified themselves as a Python developer specializing in backend development.",
+    "outcome": "User is open to receiving support or answering questions related to backend development.",
+    "context": {
+      "user_input": "Tôi là Python developer, chuyên về backend"
+    },
+    "tags": [],
+    "timestamp": "2026-04-24T12:10:25.631421"
+  },
+  {
+    "id": 6,
+    "summary": "The user received a summary of their profile along with suggestions related to caching and performance optimization.",
+    "outcome": "The user has a clearer understanding of their professional profile and relevant suggestions.",
+    "context": {
+      "user_input": "Tóm tắt profile và gợi ý của bạn cho tôi"
+    },
+    "tags": [],
+    "timestamp": "2026-04-24T12:11:01.063525"
+  }
+]

@@ -1,0 +1,12 @@
+[
+  {
+    "id": 1,
+    "summary": "User requested a summary of the git workflow.",
+    "outcome": "The assistant provided a detailed explanation of the git workflow steps.",
+    "context": {
+      "user_input": "Tóm tắt lại git workflow cho tôi"
+    },
+    "tags": [],
+    "timestamp": "2026-04-24T12:03:34.820857"
+  }
+]

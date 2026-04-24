@@ -1,0 +1,1 @@
+Python virtual environments: Sử dụng venv hoặc conda để tạo môi trường ảo. Command: python -m venv .venv, sau đó activate bằng .venv/Scripts/activate (Windows) hoặc source .venv/bin/activate (Linux/Mac).

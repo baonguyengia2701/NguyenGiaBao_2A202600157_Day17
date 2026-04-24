@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "summary": "User introduced themselves as Bảo.",
+    "outcome": "User's name was successfully noted.",
+    "context": {
+      "user_input": "Xin chào, tôi tên là Bảo"
+    },
+    "tags": [],
+    "timestamp": "2026-04-24T12:00:46.112187"
+  },
+  {
+    "id": 2,
+    "summary": "User shared that they are studying Computer Science at university.",
+    "outcome": "User opened up about their field of study.",
+    "context": {
+      "user_input": "Tôi đang học Computer Science ở đại học"
+    },
+    "tags": [],
+    "timestamp": "2026-04-24T12:00:49.820916"
+  },
+  {
+    "id": 3,
+    "summary": "User asked for lunch suggestions.",
+    "outcome": "Assistant provided several lunch options.",
+    "context": {
+      "user_input": "Bạn có thể gợi ý cho tôi món ăn trưa không?"
+    },
+    "tags": [],
+    "timestamp": "2026-04-24T12:01:01.030529"
+  },
+  {
+    "id": 4,
+    "summary": "The user asked for their name, and the assistant identified the user's name as Bảo.",
+    "outcome": "User's name was confirmed as Bảo.",
+    "context": {
+      "user_input": "Tôi tên gì nhỉ?"
+    },
+    "tags": [],
+    "timestamp": "2026-04-24T12:01:09.611959"
+  },
+  {
+    "id": 5,
+    "summary": "User introduced themselves as Bảo.",
+    "outcome": "Establishment of user identity.",
+    "context": {
+      "user_input": "Xin chào, tôi tên là Bảo"
+    },
+    "tags": [],
+    "timestamp": "2026-04-24T12:07:06.319584"
+  },
+  {
+    "id": 6,
+    "summary": "User shared that they are studying Computer Science at university.",
+    "outcome": "User provided information about their field of study.",
+    "context": {
+      "user_input": "Tôi đang học Computer Science ở đại học"
+    },
+    "tags": [],
+    "timestamp": "2026-04-24T12:07:11.236027"
+  },
+  {
+    "id": 7,
+    "summary": "User asked for lunch suggestions and received a list of options.",
+    "outcome": "User has been provided with various lunch ideas.",
+    "context": {
+      "user_input": "Bạn có thể gợi ý cho tôi món ăn trưa không?"
+    },
+    "tags": [],
+    "timestamp": "2026-04-24T12:07:19.015455"
+  },
+  {
+    "id": 8,
+    "summary": "User confirmed their name.",
+    "outcome": "User's name was identified as Bảo.",
+    "context": {
+      "user_input": "Tôi tên gì nhỉ?"
+    },
+    "tags": [],
+    "timestamp": "2026-04-24T12:07:24.525169"
+  }
+]

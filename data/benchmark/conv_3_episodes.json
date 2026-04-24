@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "summary": "User debugged Docker networking issues related to container communication.",
+    "outcome": "User learned that containers need to communicate using service names instead of localhost.",
+    "context": {
+      "user_input": "Hôm qua tôi đã debug Docker networking, vấn đề là container không thể gọi nhau bằng localhost"
+    },
+    "tags": [],
+    "timestamp": "2026-04-24T12:02:35.341268"
+  },
+  {
+    "id": 2,
+    "summary": "The user learned how to resolve connectivity issues between Docker containers.",
+    "outcome": "User has gained knowledge on using service names and network configurations in Docker.",
+    "context": {
+      "user_input": "Lần trước tôi đã làm gì để fix lỗi này?"
+    },
+    "tags": [],
+    "timestamp": "2026-04-24T12:02:47.551511"
+  },
+  {
+    "id": 3,
+    "summary": "The user successfully applied an old method to solve a problem.",
+    "outcome": "User expressed gratitude for the success.",
+    "context": {
+      "user_input": "Cảm ơn, áp dụng lại cách cũ thành công rồi"
+    },
+    "tags": [],
+    "timestamp": "2026-04-24T12:02:50.147196"
+  },
+  {
+    "id": 4,
+    "summary": "User summarized their learning experience with Docker networking, discussing issues faced and solutions found.",
+    "outcome": "User successfully learned and applied knowledge to solve the issue.",
+    "context": {
+      "user_input": "Tóm tắt bài học Docker networking của tôi"
+    },
+    "tags": [],
+    "timestamp": "2026-04-24T12:02:58.513760"
+  },
+  {
+    "id": 5,
+    "summary": "The user discussed debugging Docker networking issues related to container communication.",
+    "outcome": "The user shared their experience and solutions regarding the issue.",
+    "context": {
+      "user_input": "Hôm qua tôi đã debug Docker networking, vấn đề là container không thể gọi nhau bằng localhost"
+    },
+    "tags": [],
+    "timestamp": "2026-04-24T12:08:31.695806"
+  },
+  {
+    "id": 6,
+    "summary": "User learned how to fix an issue by using the service name in the Docker configuration and recognized the importance of Docker network.",
+    "outcome": "User successfully understood the solution to the problem.",
+    "context": {
+      "user_input": "Lần trước tôi đã làm gì để fix lỗi này?"
+    },
+    "tags": [],
+    "timestamp": "2026-04-24T12:08:48.704129"
+  },
+  {
+    "id": 7,
+    "summary": "User successfully applied an old method to solve a connectivity issue between containers.",
+    "outcome": "User resolved the problem with Docker networking.",
+    "context": {
+      "user_input": "Cảm ơn, áp dụng lại cách cũ thành công rồi"
+    },
+    "tags": [],
+    "timestamp": "2026-04-24T12:08:54.078961"
+  },
+  {
+    "id": 8,
+    "summary": "User summarized their learning experience regarding Docker networking, including issues faced and solutions found.",
+    "outcome": "User successfully learned how to facilitate communication between Docker containers.",
+    "context": {
+      "user_input": "Tóm tắt bài học Docker networking của tôi"
+    },
+    "tags": [],
+    "timestamp": "2026-04-24T12:09:09.747245"
+  }
+]

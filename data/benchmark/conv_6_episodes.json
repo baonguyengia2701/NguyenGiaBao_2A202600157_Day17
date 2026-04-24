@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "summary": "User introduced themselves as Minh and mentioned their profession as a DevOps engineer.",
+    "outcome": "User's name and profession were established.",
+    "context": {
+      "user_input": "Tôi tên là Minh, làm DevOps engineer"
+    },
+    "tags": [],
+    "timestamp": "2026-04-24T12:14:00.658349"
+  },
+  {
+    "id": 2,
+    "summary": "User initiated a conversation about setting up a CI/CD pipeline and received guidance on the steps involved.",
+    "outcome": "User is informed about the process to set up a CI/CD pipeline.",
+    "context": {
+      "user_input": "Hôm nay tôi cần setup CI/CD pipeline"
+    },
+    "tags": [],
+    "timestamp": "2026-04-24T12:14:09.342340"
+  },
+  {
+    "id": 3,
+    "summary": "The user mentioned their use of GitHub Actions and received guidance on setting it up.",
+    "outcome": "User is informed about how to configure GitHub Actions for their CI/CD pipeline.",
+    "context": {
+      "user_input": "Tôi dùng GitHub Actions"
+    },
+    "tags": [],
+    "timestamp": "2026-04-24T12:14:20.179889"
+  },
+  {
+    "id": 4,
+    "summary": "The user discussed setting up a CI/CD pipeline with GitHub Actions and deploying an application to AWS ECS.",
+    "outcome": "The user received guidance on configuring the pipeline and deployment steps.",
+    "context": {
+      "user_input": "Tổng kết lại tất cả những gì chúng ta đã thảo luận"
+    },
+    "tags": [],
+    "timestamp": "2026-04-24T12:16:16.924324"
+  },
+  {
+    "id": 5,
+    "summary": "The user asked for their name and profession.",
+    "outcome": "The assistant provided the user's name as Minh and their profession as a DevOps engineer.",
+    "context": {
+      "user_input": "Tôi tên gì và làm gì nhỉ?"
+    },
+    "tags": [],
+    "timestamp": "2026-04-24T12:16:20.189225"
+  }
+]

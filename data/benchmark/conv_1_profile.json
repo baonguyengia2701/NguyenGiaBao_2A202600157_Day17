@@ -1,0 +1,32 @@
+{
+  "name": {
+    "value": "Bảo",
+    "updated_at": "2026-04-24T12:07:24.524452",
+    "previous_value": "Bảo"
+  },
+  "field_of_study": {
+    "value": "Computer Science",
+    "updated_at": "2026-04-24T12:07:11.235227",
+    "previous_value": "Computer Science"
+  },
+  "educational_institution": {
+    "value": "university",
+    "updated_at": "2026-04-24T12:00:49.820630",
+    "previous_value": null
+  },
+  "favorite_food": {
+    "value": "phở",
+    "updated_at": "2026-04-24T12:01:05.684425",
+    "previous_value": null
+  },
+  "education_level": {
+    "value": "university",
+    "updated_at": "2026-04-24T12:07:11.235702",
+    "previous_value": null
+  },
+  "food_preference": {
+    "value": "phở",
+    "updated_at": "2026-04-24T12:07:22.341404",
+    "previous_value": null
+  }
+}

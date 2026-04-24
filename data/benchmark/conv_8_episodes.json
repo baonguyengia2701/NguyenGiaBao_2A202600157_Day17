@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "summary": "User completed a project involving REST API using FastAPI.",
+    "outcome": "User is congratulated for completing the project.",
+    "context": {
+      "user_input": "Tôi vừa hoàn thành xong project REST API với FastAPI"
+    },
+    "tags": [],
+    "timestamp": "2026-04-24T12:18:16.615912"
+  },
+  {
+    "id": 2,
+    "summary": "User successfully deployed a REST API on Heroku.",
+    "outcome": "User received congratulations and was asked about their experience.",
+    "context": {
+      "user_input": "Deploy lên Heroku thành công"
+    },
+    "tags": [],
+    "timestamp": "2026-04-24T12:18:23.962690"
+  },
+  {
+    "id": 3,
+    "summary": "User discussed their previous project involving a REST API using FastAPI, which was successfully deployed on Heroku with JWT authentication and other features.",
+    "outcome": "User reflected on their positive experience with the project.",
+    "context": {
+      "user_input": "Lần trước mình đã làm project gì và kết quả thế nào?"
+    },
+    "tags": [],
+    "timestamp": "2026-04-24T12:18:31.550786"
+  }
+]

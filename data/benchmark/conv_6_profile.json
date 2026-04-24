@@ -1,0 +1,27 @@
+{
+  "name": {
+    "value": "Minh",
+    "updated_at": "2026-04-24T12:16:20.188470",
+    "previous_value": "Minh"
+  },
+  "profession": {
+    "value": "DevOps engineer",
+    "updated_at": "2026-04-24T12:16:20.188965",
+    "previous_value": "DevOps engineer"
+  },
+  "tool_used": {
+    "value": "GitHub Actions",
+    "updated_at": "2026-04-24T12:14:20.179164",
+    "previous_value": null
+  },
+  "platform_used": {
+    "value": "GitHub Actions",
+    "updated_at": "2026-04-24T12:16:16.923634",
+    "previous_value": null
+  },
+  "deployment_target": {
+    "value": "AWS ECS",
+    "updated_at": "2026-04-24T12:16:16.923897",
+    "previous_value": null
+  }
+}

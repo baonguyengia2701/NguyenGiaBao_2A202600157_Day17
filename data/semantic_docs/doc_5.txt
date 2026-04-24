@@ -1,0 +1,1 @@
+Database indexing: Index giúp tăng tốc query nhưng làm chậm write operations. Đánh index cho columns thường dùng trong WHERE, JOIN, ORDER BY. Không đánh index cho columns có low cardinality.
